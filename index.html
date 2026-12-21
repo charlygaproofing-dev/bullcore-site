@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bullcore Roofing &amp; Construction — San Antonio, TX</title>
-<meta name="description" content="Bullcore Roofing & Construction in San Antonio, TX. Free roof inspections, roof replacement, roof repair, insurance claim help and standing seam metal roofing. Call (210) 875-7535.">
+<title>Bullcore Roofing &amp; Construction — San Antonio, Austin, Houston &amp; Dallas, TX</title>
+<meta name="description" content="Bullcore Roofing & Construction serves San Antonio, Austin, Houston and Dallas, TX. Free roof inspections, roof replacement, roof repair, insurance claim help and standing seam metal roofing. Call (210) 875-7535.">
 <link rel="icon" type="image/png" href="logo.png">
-<meta property="og:title" content="Bullcore Roofing &amp; Construction — San Antonio, TX">
-<meta property="og:description" content="Free roof inspections, roof replacement, insurance claim help and standing seam metal roofing in San Antonio, TX. Call (210) 875-7535.">
+<meta property="og:title" content="Bullcore Roofing &amp; Construction — Texas">
+<meta property="og:description" content="Free roof inspections, roof replacement, insurance claim help and standing seam metal roofing. Serving San Antonio, Austin, Houston & Dallas. Call (210) 875-7535.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bullcore.construction/">
 <meta property="og:image" content="https://bullcore.construction/logo.png">
@@ -24,13 +24,16 @@
   header nav a:hover{ color:var(--orange); }
   .call-btn{ background:var(--orange); color:#fff !important; padding:11px 18px; border-radius:8px; white-space:nowrap; }
   @media (max-width:640px){ header nav a:not(.call-btn){ display:none; } }
-  .hero{ background:var(--navy); color:#fff; padding:56px 0 64px; text-align:center; }
-  .hero h1{ font-size:2.3rem; line-height:1.15; margin-bottom:14px; }
+  .hero{ position:relative; color:#fff; padding:84px 0 92px; text-align:center; background:#0F2B4C url('img/work-crew.jpg') center 30%/cover no-repeat; }
+  .hero::before{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(15,43,76,.82), rgba(15,43,76,.68)); }
+  .hero .wrap{ position:relative; }
+  .hero h1{ font-size:2.5rem; line-height:1.12; margin-bottom:12px; text-shadow:0 2px 10px rgba(0,0,0,.35); }
   .hero h1 span{ color:var(--orange); }
-  .hero p{ font-size:1.15rem; color:#d7e1ec; max-width:640px; margin:0 auto 26px; }
+  .hero p{ font-size:1.15rem; color:#e6edf5; max-width:560px; margin:0 auto 26px; }
   .hero .cta{ display:inline-block; background:var(--orange); color:#fff; text-decoration:none; font-weight:700; font-size:1.1rem; padding:15px 30px; border-radius:10px; margin:0 6px 10px; }
-  .hero .cta.ghost{ background:transparent; border:2px solid #fff; }
-  .hero .sub{ margin-top:8px; font-size:.95rem; color:#9fb4c9; }
+  .hero .cta.ghost{ background:rgba(255,255,255,.12); border:2px solid #fff; }
+  .hero .areas-line{ margin-top:16px; font-weight:700; letter-spacing:.04em; font-size:.98rem; color:#fff; }
+  .hero .areas-line span{ color:var(--orange); }
   .trust{ background:var(--orange); color:#fff; }
   .trust .wrap{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px 34px; padding-top:14px; padding-bottom:14px; font-weight:700; font-size:.98rem; text-align:center; }
   section{ padding:52px 0; }
@@ -39,8 +42,15 @@
   .lede{ text-align:center; color:var(--muted); max-width:640px; margin:0 auto 28px; }
   .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
   .card{ background:#fff; border:1px solid #e2e8f0; border-top:4px solid var(--orange); border-radius:10px; padding:22px; }
+  .card .ic{ width:46px; height:46px; border-radius:12px; background:#fdf0e9; display:flex; align-items:center; justify-content:center; margin-bottom:12px; }
+  .card .ic svg{ width:26px; height:26px; stroke:var(--orange); fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
   .card h3{ color:var(--navy); margin-bottom:8px; font-size:1.12rem; }
   .card p{ color:var(--muted); font-size:.98rem; }
+  .areas{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:18px; }
+  .city{ background:var(--navy); color:#fff; border-radius:12px; padding:26px 20px; text-align:center; }
+  .city svg{ width:30px; height:30px; stroke:var(--orange); fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; margin-bottom:8px; }
+  .city h3{ font-size:1.25rem; margin-bottom:4px; }
+  .city p{ color:#b9c9da; font-size:.92rem; }
   .gallery{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
   .shot{ border-radius:10px; overflow:hidden; border:1px solid #e2e8f0; background:#fff; }
   .shot img{ width:100%; height:300px; object-fit:cover; display:block; }
@@ -63,6 +73,24 @@
   footer{ background:var(--navy); color:#c8d5e2; text-align:center; padding:26px 0; font-size:.92rem; }
   footer strong{ color:#fff; }
   footer a{ color:#fff; }
+  /* Chat bot */
+  #bc-chat-btn{ position:fixed; right:20px; bottom:20px; z-index:50; background:var(--orange); color:#fff; border:none; border-radius:999px; padding:14px 22px; font-size:1rem; font-weight:700; cursor:pointer; box-shadow:0 6px 20px rgba(15,43,76,.35); display:flex; align-items:center; gap:8px; }
+  #bc-chat-btn svg{ width:20px; height:20px; fill:#fff; }
+  #bc-chat{ position:fixed; right:20px; bottom:84px; z-index:50; width:340px; max-width:calc(100vw - 32px); height:480px; max-height:calc(100vh - 120px); background:#fff; border-radius:14px; box-shadow:0 12px 40px rgba(15,43,76,.35); display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; }
+  #bc-chat.open{ display:flex; }
+  #bc-chat .head{ background:var(--navy); color:#fff; padding:14px 16px; }
+  #bc-chat .head strong{ display:block; font-size:1rem; }
+  #bc-chat .head small{ color:#b9c9da; }
+  #bc-msgs{ flex:1; overflow-y:auto; padding:14px; background:var(--alt); display:flex; flex-direction:column; gap:10px; }
+  .bc-msg{ max-width:85%; padding:10px 13px; border-radius:12px; font-size:.94rem; line-height:1.45; }
+  .bc-bot{ background:#fff; border:1px solid #e2e8f0; align-self:flex-start; border-bottom-left-radius:4px; }
+  .bc-user{ background:var(--navy); color:#fff; align-self:flex-end; border-bottom-right-radius:4px; }
+  .bc-opts{ display:flex; flex-wrap:wrap; gap:8px; }
+  .bc-opts button{ background:#fff; border:2px solid var(--orange); color:var(--navy); font-weight:600; border-radius:999px; padding:7px 13px; cursor:pointer; font-size:.88rem; }
+  .bc-opts button:hover{ background:var(--orange); color:#fff; }
+  #bc-form{ display:flex; border-top:1px solid #e2e8f0; }
+  #bc-input{ flex:1; border:none; padding:13px 14px; font-size:.95rem; font-family:inherit; outline:none; }
+  #bc-send{ background:var(--orange); color:#fff; border:none; padding:0 18px; font-weight:700; cursor:pointer; }
 </style>
 </head>
 <body>
@@ -71,6 +99,7 @@
     <img src="logo.png" alt="Bullcore Roofing &amp; Construction">
     <nav>
       <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
       <a href="#work">Our Work</a>
       <a href="#book">Book</a>
       <a class="call-btn" href="tel:+12108757535">Call (210) 875-7535</a>
@@ -80,11 +109,11 @@
 
 <div class="hero">
   <div class="wrap">
-    <h1>Bullcore Roofing <span>&amp; Construction</span></h1>
-    <p>Roofing and construction in San Antonio, TX. Free roof inspections — we climb up, document everything, and show you the photos.</p>
+    <h1>Your Roof, <span>Done Right.</span></h1>
+    <p>Free roof inspections with photo documentation — no pressure, no obligation.</p>
     <a class="cta" href="#book">Book Your Free Inspection</a>
     <a class="cta ghost" href="tel:+12108757535">Call (210) 875-7535</a>
-    <div class="sub">Free inspections · No pressure, no obligation</div>
+    <div class="areas-line">SAN ANTONIO <span>·</span> AUSTIN <span>·</span> HOUSTON <span>·</span> DALLAS</div>
   </div>
 </div>
 
@@ -93,66 +122,101 @@
     <span>✓ Free Roof Inspections</span>
     <span>✓ Photo Documentation</span>
     <span>✓ Insurance Claim Help</span>
-    <span>✓ Local San Antonio Crew</span>
+    <span>✓ Local Texas Crews</span>
   </div>
 </div>
 
 <section id="services">
   <div class="wrap">
     <h2>Our Services</h2>
-    <p class="lede">From a free inspection to a full replacement, one local crew is accountable for the whole job.</p>
+    <p class="lede">From a free inspection to a full replacement, one accountable crew handles the whole job.</p>
     <div class="grid">
       <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
         <h3>Free Roof Inspections</h3>
         <p>Hail and storm damage isn't always visible from the ground. We climb up, document everything, and show you the photos — free.</p>
       </div>
       <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div>
         <h3>Roof Replacement</h3>
         <p>From tear-off to final walkthrough, one crew accountable for the whole job. Architectural shingles and metal options.</p>
       </div>
       <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
         <h3>Roof Repair</h3>
         <p>Leaks, missing shingles, storm damage. We find the real source of the problem and fix it right the first time.</p>
       </div>
       <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <h3>Insurance Claim Help</h3>
         <p>Filing a roof claim? We document the damage and back you up through the whole insurance process, step by step.</p>
       </div>
       <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20L20 4"/><path d="M8 20L20 8"/><path d="M12 20l8-8"/></svg></div>
         <h3>Standing Seam Metal Roofing</h3>
         <p>Clean lines and serious durability, built to outlast the Texas weather.</p>
       </div>
       <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21h16"/><path d="M6 21V8l6-5 6 5v13"/><path d="M10 21v-5h4v5"/></svg></div>
         <h3>Construction</h3>
-        <p>Framing and construction work for homeowners and builders in the San Antonio area.</p>
+        <p>Framing and construction work for homeowners and builders across Texas.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="work" class="alt">
+<section id="areas" class="alt">
+  <div class="wrap">
+    <h2>We Serve Your City</h2>
+    <p class="lede">Bullcore crews work across Texas' biggest metros. Same standard, same photo documentation, every city.</p>
+    <div class="areas">
+      <div class="city">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <h3>San Antonio</h3>
+        <p>Home base — fastest scheduling</p>
+      </div>
+      <div class="city">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <h3>Austin</h3>
+        <p>Inspections &amp; replacements</p>
+      </div>
+      <div class="city">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <h3>Houston</h3>
+        <p>Storm &amp; hail damage specialists</p>
+      </div>
+      <div class="city">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <h3>Dallas</h3>
+        <p>Inspections &amp; replacements</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
   <div class="wrap">
     <h2>Our Work</h2>
-    <p class="lede">Real roofs, real crews, right here in San Antonio. Watch the videos on <a href="https://www.instagram.com/bullcoreroofing/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/profile.php?id=61597656065964" target="_blank" rel="noopener">Facebook</a>.</p>
+    <p class="lede">Real roofs, real crews, right here in Texas. Watch the videos on <a href="https://www.instagram.com/bullcoreroofing/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/profile.php?id=61597656065964" target="_blank" rel="noopener">Facebook</a>.</p>
     <div class="gallery">
-      <figure class="shot"><img src="img/work-crew.jpg" alt="Bullcore crew installing a roof in San Antonio"><figcaption>Roof installation — San Antonio, TX</figcaption></figure>
+      <figure class="shot"><img src="img/work-crew.jpg" alt="Bullcore crew installing a roof in Texas"><figcaption>Roof installation — Texas</figcaption></figure>
       <figure class="shot"><img src="img/work-standing-seam.jpg" alt="Standing seam metal roof installed by Bullcore"><figcaption>Standing seam metal roofing</figcaption></figure>
       <figure class="shot"><img src="img/work-metal-shingle.jpg" alt="Shingle and metal roof options by Bullcore"><figcaption>Shingles or metal — we install both</figcaption></figure>
       <figure class="shot"><img src="img/work-timelapse.jpg" alt="Full roof replacement by Bullcore"><figcaption>Full roof replacement, start to finish</figcaption></figure>
-      <figure class="shot"><img src="img/work-before-after.jpg" alt="Home protected by a Bullcore roof"><figcaption>Another San Antonio home protected</figcaption></figure>
+      <figure class="shot"><img src="img/work-before-after.jpg" alt="Home protected by a Bullcore roof"><figcaption>Another Texas home protected</figcaption></figure>
       <figure class="shot"><img src="img/work-hail.jpg" alt="Hail damage roof inspection by Bullcore"><figcaption>Storm &amp; hail damage inspections</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="alt about" style="background:#fff;">
+<section class="alt about">
   <div class="wrap">
     <h2>About Bullcore</h2>
-    <p>Bullcore Roofing &amp; Construction serves homeowners in San Antonio, TX with roof inspections, roof replacement and construction work. We show you exactly what your roof looks like — with photos — before you decide anything.</p>
+    <p>Bullcore Roofing &amp; Construction serves homeowners in San Antonio, Austin, Houston and Dallas with roof inspections, roof replacement and construction work. We show you exactly what your roof looks like — with photos — before you decide anything.</p>
   </div>
 </section>
 
-<section id="book" class="alt">
+<section id="book">
   <div class="wrap">
     <h2>Book Your Free Roof Inspection</h2>
     <p class="lede">Fill this out and we'll get you scheduled. It opens WhatsApp with your info ready to send — or call us at (210) 875-7535.</p>
@@ -183,11 +247,11 @@
   </div>
 </section>
 
-<section class="contact">
+<section class="contact alt">
   <div class="wrap">
     <h2>Contact</h2>
     <a class="big" href="tel:+12108757535">(210) 875-7535</a>
-    <p>Call or text — San Antonio, TX · Mon–Sat 8 AM–6 PM</p>
+    <p>Call or text — San Antonio · Austin · Houston · Dallas · Mon–Sat 8 AM–6 PM</p>
     <a class="cta" href="sms:+12108757535">Text Us</a>
     <div class="socials">
       <a href="https://www.facebook.com/profile.php?id=61597656065964" target="_blank" rel="noopener">Facebook</a>
@@ -198,11 +262,29 @@
 
 <footer>
   <div class="wrap">
-    <strong>Bullcore Roofing &amp; Construction</strong> · San Antonio, TX · <a href="tel:+12108757535">(210) 875-7535</a> · bullcore.construction
+    <strong>Bullcore Roofing &amp; Construction</strong> · San Antonio · Austin · Houston · Dallas, TX · <a href="tel:+12108757535">(210) 875-7535</a> · bullcore.construction
   </div>
 </footer>
 
+<button id="bc-chat-btn" aria-label="Chat with Bullcore">
+  <svg viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.9 2 11.8c0 2.8 1.5 5.3 3.9 7L6 22l3.4-1.8c.8.2 1.7.3 2.6.3 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg>
+  Chat with us
+</button>
+
+<div id="bc-chat" role="dialog" aria-label="Bullcore chat">
+  <div class="head">
+    <strong>Bullcore Assistant</strong>
+    <small>Typically replies right away · Mon–Sat 8 AM–6 PM</small>
+  </div>
+  <div id="bc-msgs"></div>
+  <form id="bc-form">
+    <input id="bc-input" type="text" placeholder="Type your message..." autocomplete="off">
+    <button id="bc-send" type="submit">Send</button>
+  </form>
+</div>
+
 <script>
+  /* Booking form -> WhatsApp */
   document.getElementById('bookForm').addEventListener('submit', function(e){
     e.preventDefault();
     var v = function(id){ return document.getElementById(id).value.trim(); };
@@ -218,6 +300,128 @@
     if (notes) lines.push('Notes: ' + notes);
     window.open('https://wa.me/12108757535?text=' + encodeURIComponent(lines.join('\n')), '_blank');
   });
+
+  /* Chat bot */
+  (function(){
+    var btn = document.getElementById('bc-chat-btn');
+    var box = document.getElementById('bc-chat');
+    var msgs = document.getElementById('bc-msgs');
+    var form = document.getElementById('bc-form');
+    var input = document.getElementById('bc-input');
+    var started = false;
+    var flow = null; /* booking flow state */
+    var lead = {};
+
+    function add(text, who){
+      var d = document.createElement('div');
+      d.className = 'bc-msg ' + (who === 'user' ? 'bc-user' : 'bc-bot');
+      d.textContent = text;
+      msgs.appendChild(d);
+      msgs.scrollTop = msgs.scrollHeight;
+      return d;
+    }
+    function options(list){
+      var row = document.createElement('div');
+      row.className = 'bc-opts';
+      list.forEach(function(label){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = label;
+        b.addEventListener('click', function(){ handle(label); });
+        row.appendChild(b);
+      });
+      msgs.appendChild(row);
+      msgs.scrollTop = msgs.scrollHeight;
+    }
+    function mainOptions(){
+      options(['Book a free inspection', 'Services & prices', 'Service areas', 'Call now']);
+    }
+    function start(){
+      if (started) return;
+      started = true;
+      add("Hi! I'm the Bullcore assistant. 🏠 I can book your FREE roof inspection or answer quick questions. What do you need?", 'bot');
+      mainOptions();
+    }
+    function waLink(){
+      var lines = ['Hi Bullcore! (from the website chat)',
+        'Name: ' + (lead.name || ''),
+        'Phone: ' + (lead.phone || ''),
+        'Address: ' + (lead.address || ''),
+        'Service: ' + (lead.service || 'Free roof inspection'),
+        'Preferred: ' + (lead.when || 'Flexible')];
+      return 'https://wa.me/12108757535?text=' + encodeURIComponent(lines.join('\n'));
+    }
+    function finishFlow(){
+      add('Perfect — tap below to send your request on WhatsApp and we\'ll confirm your appointment. Or call us at (210) 875-7535.', 'bot');
+      var row = document.createElement('div');
+      row.className = 'bc-opts';
+      var a = document.createElement('button');
+      a.type = 'button';
+      a.textContent = 'Send on WhatsApp ✓';
+      a.addEventListener('click', function(){ window.open(waLink(), '_blank'); });
+      row.appendChild(a);
+      msgs.appendChild(row);
+      msgs.scrollTop = msgs.scrollHeight;
+      flow = null;
+    }
+    function handle(text){
+      var t = text.trim();
+      if (!t) return;
+      add(t, 'user');
+      input.value = '';
+      var low = t.toLowerCase();
+
+      if (flow === 'name'){ lead.name = t; flow = 'phone'; add('Thanks, ' + t.split(' ')[0] + '! What\'s the best phone number to reach you?', 'bot'); return; }
+      if (flow === 'phone'){ lead.phone = t; flow = 'address'; add('Got it. What\'s the property address? (street, city, ZIP)', 'bot'); return; }
+      if (flow === 'address'){ lead.address = t; flow = 'when'; add('And when works best for you? We book Mon–Sat, 8 AM–6 PM. (e.g. "Thursday morning")', 'bot'); return; }
+      if (flow === 'when'){ lead.when = t; lead.service = lead.service || 'Free roof inspection'; finishFlow(); return; }
+
+      if (low.indexOf('book') > -1 || low.indexOf('inspection') > -1 || low.indexOf('schedule') > -1 || low.indexOf('appointment') > -1){
+        flow = 'name'; lead = {};
+        add("Let's book your FREE roof inspection. First — what's your full name?", 'bot');
+        return;
+      }
+      if (low.indexOf('call now') > -1){ add('Tap to call us: (210) 875-7535 — or keep chatting here and I\'ll take your info.', 'bot'); window.location.href = 'tel:+12108757535'; return; }
+      if (low.indexOf('area') > -1 || low.indexOf('austin') > -1 || low.indexOf('houston') > -1 || low.indexOf('dallas') > -1 || low.indexOf('antonio') > -1 || low.indexOf('where') > -1){
+        add('We serve San Antonio, Austin, Houston and Dallas. Want to book a free inspection in your city?', 'bot');
+        options(['Book a free inspection', 'Call now']);
+        return;
+      }
+      if (low.indexOf('service') > -1 || low.indexOf('price') > -1 || low.indexOf('cost') > -1 || low.indexOf('much') > -1){
+        add('Inspections are 100% FREE. We also do roof replacement, repairs, insurance claim help, standing seam metal roofing and construction. For an exact quote we inspect first — with photos — so there are no surprises.', 'bot');
+        options(['Book a free inspection', 'Service areas']);
+        return;
+      }
+      if (low.indexOf('insurance') > -1 || low.indexOf('claim') > -1){
+        add('Yes — we document the damage with photos and back you up through the whole insurance claim process, step by step. Want us to come look at your roof for free?', 'bot');
+        options(['Book a free inspection', 'Call now']);
+        return;
+      }
+      if (low.indexOf('metal') > -1 || low.indexOf('standing seam') > -1){
+        add('Standing seam is our specialty — clean lines and built to outlast Texas weather. We can inspect your roof free and quote both shingle and metal options.', 'bot');
+        options(['Book a free inspection', 'Services & prices']);
+        return;
+      }
+      if (low.indexOf('hour') > -1 || low.indexOf('open') > -1 || low.indexOf('when') > -1){
+        add('We book appointments Monday–Saturday, 8 AM–6 PM. Call or text (210) 875-7535 anytime.', 'bot');
+        mainOptions();
+        return;
+      }
+      if (low.indexOf('hi') === 0 || low.indexOf('hello') > -1 || low.indexOf('hola') > -1){
+        add('Hi there! 👋 Want a free roof inspection, or do you have a question about your roof?', 'bot');
+        mainOptions();
+        return;
+      }
+      add("I can help with that — the fastest way is a free inspection so we see your roof with photos. Or call us at (210) 875-7535 and a person will take care of you.", 'bot');
+      mainOptions();
+    }
+
+    btn.addEventListener('click', function(){
+      box.classList.toggle('open');
+      if (box.classList.contains('open')){ start(); input.focus(); }
+    });
+    form.addEventListener('submit', function(e){ e.preventDefault(); handle(input.value); });
+  })();
 </script>
 </body>
 </html>
